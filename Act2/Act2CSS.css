@@ -1,0 +1,16 @@
+table, th, td{
+  border: 1px solid black;
+  border-collapse: collapse;
+    display: table-cell;
+  vertical-align: inherit;
+  font-weight: bold;
+  text-align: center;
+}
+
+.myDiv{
+  background-color: white;
+  text-align: center;
+}
+h3 {
+    text-align: left;
+}
